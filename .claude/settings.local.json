@@ -8,7 +8,9 @@
       "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Mario\\\\Desktop\\\\yt_auto_post\" | Where-Object { -not $_.PSIsContainer })",
       "PowerShell($items = @\\(Get-ChildItem \"C:\\\\Users\\\\Mario\\\\Desktop\\\\yt_auto_post\" -Force -ErrorAction SilentlyContinue\\); $items | ForEach-Object { Write-Host \"Name: $\\($_.Name\\), IsContainer: $\\($_.PSIsContainer\\), FullName: $\\($_.FullName\\)\" })",
       "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Mario\" -Force -ErrorAction SilentlyContinue | Where-Object { $_.PSIsContainer } | Select-Object Name)",
-      "PowerShell(Get-Item *)"
+      "PowerShell(Get-Item *)",
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\Mario\\\\Desktop\\\\yt_auto_post\" -Force)",
+      "Bash(Select-Object Name, Length)"
     ]
   }
 }
